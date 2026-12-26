@@ -1,3 +1,5 @@
+![Platform](https://img.shields.io/badge/platform-MacOS-6d9fba) [![Release](https://img.shields.io/badge/Release-V0.1.0-fc1ba6)](https://github.com/yoons100/TGGBridge/releases) [![License: AGPL3.0](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/yoons100/TGGBridge/blob/main/LICENSE)
+
 ---
 ### A menu bar app 
 #### for macOS that relays Syphon output from TestGridGenerator
